@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alpha Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/design-system.css" />
+    <link rel="stylesheet" href="styles/layout.css" />
+    <link rel="stylesheet" href="styles/components/header.css" />
+    <link rel="stylesheet" href="styles/components/mobile-header.css" />
+    <link rel="stylesheet" href="styles/components/category-nav.css" />
+    <link rel="stylesheet" href="styles/components/hero-banner.css" />
+    <link rel="stylesheet" href="styles/components/section.css" />
+    <link rel="stylesheet" href="styles/components/cards.css" />
+    <link rel="stylesheet" href="styles/components/footer.css" />
+    <link rel="stylesheet" href="styles/components/bottom-nav.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="header-top container">
+          <div class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">Alpha Marketplace</span>
+          </div>
+          <div class="search-bar">
+            <!-- TODO: Wire search input to backend service. -->
+            <input
+              type="text"
+              placeholder="Search products, brands, and categories"
+              aria-label="Search products"
+            />
+            <button class="btn primary" type="button">Search</button>
+          </div>
+          <div class="header-actions">
+            <button class="icon-button" type="button">
+              <span class="icon">👤</span>
+              <span>Account</span>
+            </button>
+            <button class="icon-button" type="button">
+              <span class="icon">📦</span>
+              <span>Orders</span>
+            </button>
+            <button class="icon-button" type="button">
+              <span class="icon">💖</span>
+              <span>Wishlist</span>
+            </button>
+            <button class="icon-button" type="button">
+              <span class="icon">🛒</span>
+              <span>Cart</span>
+              <span class="badge">2</span>
+            </button>
+          </div>
+        </div>
+        <nav class="category-nav">
+          <div class="container">
+            <a href="#" class="active">All Categories</a>
+            <a href="#">Electronics</a>
+            <a href="#">Fashion</a>
+            <a href="#">Home &amp; Living</a>
+            <a href="#">Beauty</a>
+            <a href="#">Sports</a>
+            <a href="#">Toys</a>
+            <a href="#">Automotive</a>
+            <a href="#">Books</a>
+          </div>
+        </nav>
+      </header>
+
+      <header class="mobile-header">
+        <div class="mobile-header-top">
+          <div class="logo">
+            <span class="logo-mark">A</span>
+          </div>
+          <div class="mobile-actions">
+            <button class="icon-button" type="button" aria-label="Wishlist">
+              💖
+            </button>
+            <button class="icon-button" type="button" aria-label="Cart">
+              🛒<span class="badge">2</span>
+            </button>
+          </div>
+        </div>
+        <div class="mobile-search">
+          <!-- TODO: Wire mobile search input to backend service. -->
+          <input type="text" placeholder="Search products, brands, and categories" />
+          <button class="btn primary" type="button">Search</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-banner">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <h1>Prices you'll love, daily</h1>
+            <p>Up to 50% off on top electronic brands this week.</p>
+            <button class="btn primary" type="button">Shop Deals</button>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <h2>Weekly Promotions</h2>
+            <a class="link" href="#">View All</a>
+          </div>
+          <div class="promo-grid">
+            <article class="promo-card promo-one">
+              <span class="promo-badge">Limited Time</span>
+              <h3>Tech Week Sale</h3>
+            </article>
+            <article class="promo-card promo-two">
+              <span class="promo-badge">New Arrival</span>
+              <h3>Summer Collection</h3>
+            </article>
+            <article class="promo-card promo-three">
+              <span class="promo-badge">Best Seller</span>
+              <h3>Home Refresh</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <h2>The Populars</h2>
+            <a class="link" href="#">View All</a>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-image img-headphones">
+                <span class="discount-badge">-15%</span>
+              </div>
+              <div class="product-info">
+                <h3>Wireless Noise Cancelling Headphones</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(40)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦299.00</span>
+                  <span class="old">₦349.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-watch"></div>
+              <div class="product-info">
+                <h3>Smart Fitness Watch Series 7</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(65)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦399.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-sneakers">
+                <span class="discount-badge">Sale</span>
+              </div>
+              <div class="product-info">
+                <h3>Urban Runner Sneakers</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦129.50</span>
+                  <span class="old">₦150.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-serum"></div>
+              <div class="product-info">
+                <h3>Advanced Hydrating Serum</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦45.00</span>
+                  <span class="old">₦60.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-backpack">
+                <span class="discount-badge">-20%</span>
+              </div>
+              <div class="product-info">
+                <h3>Everyday Tech Backpack</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(330)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦89.99</span>
+                  <span class="old">₦110.00</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <h2>New Arrivals</h2>
+            <a class="link" href="#">View All</a>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-image img-backpack"></div>
+              <div class="product-info">
+                <h3>Everyday Tech Backpack</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(330)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦89.99</span>
+                  <span class="old">₦110.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-serum"></div>
+              <div class="product-info">
+                <h3>Advanced Hydrating Serum</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦45.00</span>
+                  <span class="old">₦60.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-sneakers">
+                <span class="discount-badge">Sale</span>
+              </div>
+              <div class="product-info">
+                <h3>Urban Runner Sneakers</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦129.50</span>
+                  <span class="old">₦150.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-watch"></div>
+              <div class="product-info">
+                <h3>Smart Fitness Watch Series 7</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(65)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦399.00</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <h2>Across Borders</h2>
+            <a class="link" href="#">View All Regions</a>
+          </div>
+          <div class="border-grid">
+            <article class="border-card border-one">
+              <p>Products from South Korea</p>
+            </article>
+            <article class="border-card border-two">
+              <p>Products from Japan</p>
+            </article>
+            <article class="border-card border-three">
+              <p>Products from France</p>
+            </article>
+            <article class="border-card border-four">
+              <p>Products from USA</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <h2>Top Picks for You</h2>
+            <a class="link" href="#">View All</a>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-image img-headphones">
+                <span class="discount-badge">-15%</span>
+              </div>
+              <div class="product-info">
+                <h3>Wireless Noise Cancelling Headphones</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(40)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦299.00</span>
+                  <span class="old">₦349.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-watch"></div>
+              <div class="product-info">
+                <h3>Smart Fitness Watch Series 7</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(65)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦399.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-sneakers">
+                <span class="discount-badge">Sale</span>
+              </div>
+              <div class="product-info">
+                <h3>Urban Runner Sneakers</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦129.50</span>
+                  <span class="old">₦150.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-serum"></div>
+              <div class="product-info">
+                <h3>Advanced Hydrating Serum</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦45.00</span>
+                  <span class="old">₦60.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-backpack">
+                <span class="discount-badge">-20%</span>
+              </div>
+              <div class="product-info">
+                <h3>Everyday Tech Backpack</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(330)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦89.99</span>
+                  <span class="old">₦110.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-headphones"></div>
+              <div class="product-info">
+                <h3>Wireless Noise Cancelling Headphones</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(40)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦299.00</span>
+                  <span class="old">₦349.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-watch"></div>
+              <div class="product-info">
+                <h3>Smart Fitness Watch Series 7</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(65)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦399.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-sneakers">
+                <span class="discount-badge">Sale</span>
+              </div>
+              <div class="product-info">
+                <h3>Urban Runner Sneakers</h3>
+                <div class="rating">
+                  <span>★★★★☆</span>
+                  <span class="muted">(210)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦129.50</span>
+                  <span class="old">₦150.00</span>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-image img-backpack"></div>
+              <div class="product-info">
+                <h3>Everyday Tech Backpack</h3>
+                <div class="rating">
+                  <span>★★★★★</span>
+                  <span class="muted">(330)</span>
+                </div>
+                <div class="price">
+                  <span class="current">₦89.99</span>
+                  <span class="old">₦110.00</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="section-footer">
+            <button class="btn ghost" type="button">Load More Products</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <span class="logo-mark">A</span>
+              <span class="logo-text">Alpha Marketplace</span>
+            </div>
+            <p>
+              The world's most trusted marketplace for high-quality goods. Connecting
+              buyers and sellers with secure transactions and global shipping.
+            </p>
+            <div class="socials">
+              <a href="#" aria-label="Facebook">fb</a>
+              <a href="#" aria-label="Instagram">ig</a>
+              <a href="#" aria-label="Twitter">tw</a>
+            </div>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Help &amp; Support</h4>
+            <ul>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Order Status</a></li>
+              <li><a href="#">Payment Methods</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Get the App</h4>
+            <div class="qr-card">QR</div>
+            <span class="muted">Scan to download</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 Alpha Marketplace, Inc. All rights reserved.</p>
+        </div>
+      </footer>
+
+      <nav class="bottom-nav">
+        <a class="active" href="#">
+          <span class="icon">🏠</span>
+          <span>Home</span>
+        </a>
+        <a href="#">
+          <span class="icon">📂</span>
+          <span>Categories</span>
+        </a>
+        <a href="#">
+          <span class="icon">💖</span>
+          <span>Wishlist</span>
+        </a>
+        <a href="#">
+          <span class="icon">📦</span>
+          <span>Orders</span>
+        </a>
+        <a href="#">
+          <span class="icon">👤</span>
+          <span>Account</span>
+        </a>
+      </nav>
+    </div>
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
